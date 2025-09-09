@@ -1,0 +1,344 @@
+{
+  "fever": [
+    "fever",
+    "bukhar",
+    "high temperature",
+    "tez bukhar"
+  ],
+  "chills": [
+    "chills",
+    "kapkapi",
+    "thand lagna"
+  ],
+  "fatigue": [
+    "fatigue",
+    "thakan",
+    "kamzori",
+    "body pain"
+  ],
+  "weight loss": [
+    "weight loss",
+    "wajan kam hona",
+    "patla hona"
+  ],
+  "night sweats": [
+    "night sweats",
+    "raat ko pasina",
+    "raat me pasina aana"
+  ],
+  "loss of appetite": [
+    "loss of appetite",
+    "bhook na lagna",
+    "bhookh kam hona"
+  ],
+  "cough": [
+    "cough",
+    "khansi",
+    "dry cough",
+    "wet cough"
+  ],
+  "shortness of breath": [
+    "shortness of breath",
+    "saans phoolna",
+    "breathing problem"
+  ],
+  "chest pain": [
+    "chest pain",
+    "seene me dard",
+    "chati dard",
+    "angina"
+  ],
+  "wheezing": [
+    "wheezing",
+    "siti jaisi saans",
+    "saans me awaaz"
+  ],
+  "sore throat": [
+    "sore throat",
+    "gale me dard",
+    "gala kharab"
+  ],
+  "runny nose": [
+    "runny nose",
+    "naak behna",
+    "sardi",
+    "bahati naak"
+  ],
+  "nasal congestion": [
+    "nasal congestion",
+    "naak band",
+    "naak jamna"
+  ],
+  "abdominal pain": [
+    "abdominal pain",
+    "pet dard",
+    "stomach ache",
+    "tummy pain"
+  ],
+  "nausea": [
+    "nausea",
+    "man kharab",
+    "ghabrahat",
+    "matli"
+  ],
+  "vomiting": [
+    "vomiting",
+    "ulti",
+    "throwing up"
+  ],
+  "diarrhea": [
+    "diarrhea",
+    "dast",
+    "loose motion",
+    "patla mal"
+  ],
+  "constipation": [
+    "constipation",
+    "kabj",
+    "motion nahi aana"
+  ],
+  "bloating": [
+    "bloating",
+    "gas badhna",
+    "pet phoolna"
+  ],
+  "indigestion": [
+    "indigestion",
+    "apach",
+    "pet kharab"
+  ],
+  "blood in stool": [
+    "blood in stool",
+    "mal me khoon",
+    "red motion"
+  ],
+  "headache": [
+    "headache",
+    "sir dard",
+    "sar mein dard",
+    "migraine"
+  ],
+  "dizziness": [
+    "dizziness",
+    "chakkar aana",
+    "light headed"
+  ],
+  "seizure": [
+    "seizure",
+    "fits",
+    "daura",
+    "mirgi ka daura"
+  ],
+  "numbness": [
+    "numbness",
+    "sunpan",
+    "senseless feeling"
+  ],
+  "weakness": [
+    "weakness",
+    "kamzori",
+    "thakan",
+    "body weak"
+  ],
+  "tremor": [
+    "tremor",
+    "kapkapi",
+    "hath ka hilna"
+  ],
+  "memory loss": [
+    "memory loss",
+    "yaad na rehna",
+    "bholna"
+  ],
+  "back pain": [
+    "back pain",
+    "kamar dard",
+    "pith dard"
+  ],
+  "joint pain": [
+    "joint pain",
+    "jodo ka dard",
+    "guthne dard",
+    "gathiya"
+  ],
+  "muscle pain": [
+    "muscle pain",
+    "maaspehsi dard",
+    "body ache"
+  ],
+  "stiffness": [
+    "stiffness",
+    "jodo me khichav",
+    "tightness"
+  ],
+  "cramps": [
+    "cramps",
+    "maas me khichav",
+    "pet me khichav"
+  ],
+  "rash": [
+    "rash",
+    "daane",
+    "chamdi par daane"
+  ],
+  "itching": [
+    "itching",
+    "khujli",
+    "jhanjhanahat"
+  ],
+  "swelling": [
+    "swelling",
+    "swell",
+    "soojan",
+    "sujna"
+  ],
+  "skin redness": [
+    "skin redness",
+    "laal chamdi",
+    "lalima"
+  ],
+  "blisters": [
+    "blisters",
+    "chhale",
+    "phode"
+  ],
+  "ulcer": [
+    "ulcer",
+    "ghav",
+    "zakhm"
+  ],
+  "dry skin": [
+    "dry skin",
+    "sukhi chamdi"
+  ],
+  "palpitations": [
+    "palpitations",
+    "dil tez dhadakna",
+    "heart beat tez"
+  ],
+  "chest tightness": [
+    "chest tightness",
+    "seene me dabav"
+  ],
+  "fainting": [
+    "fainting",
+    "behosh hona",
+    "chakkar aana aur girna"
+  ],
+  "swollen feet": [
+    "swollen feet",
+    "pair soojna",
+    "pair sujan"
+  ],
+  "painful urination": [
+    "painful urination",
+    "peshab dard se hona"
+  ],
+  "frequent urination": [
+    "frequent urination",
+    "baar baar peshab",
+    "jyada peshab"
+  ],
+  "blood in urine": [
+    "blood in urine",
+    "peshab me khoon"
+  ],
+  "incontinence": [
+    "incontinence",
+    "peshab rok na paana"
+  ],
+  "ear pain": [
+    "ear pain",
+    "kaan dard",
+    "earache"
+  ],
+  "hearing loss": [
+    "hearing loss",
+    "sunne ki takleef",
+    "kam sunai"
+  ],
+  "ringing in ears": [
+    "ringing in ears",
+    "kaan bajna",
+    "kanon me ghanti"
+  ],
+  "loss of smell": [
+    "loss of smell",
+    "gandh na aana"
+  ],
+  "loss of taste": [
+    "loss of taste",
+    "swad na aana"
+  ],
+  "eye pain": [
+    "eye pain",
+    "aankh dard"
+  ],
+  "eye redness": [
+    "eye redness",
+    "aankh lal",
+    "aankh lalima"
+  ],
+  "eye itching": [
+    "eye itching",
+    "aankh khujli"
+  ],
+  "blurred vision": [
+    "blurred vision",
+    "dhundhla dikhna",
+    "dhundlaapan"
+  ],
+  "double vision": [
+    "double vision",
+    "do do dikhna"
+  ],
+  "watery eyes": [
+    "watery eyes",
+    "aankh se pani aana"
+  ],
+  "anxiety": [
+    "anxiety",
+    "chinta",
+    "gabrahat"
+  ],
+  "depression": [
+    "depression",
+    "udaasi",
+    "man dukhi"
+  ],
+  "confusion": [
+    "confusion",
+    "dimag me uljhan",
+    "bhoolna"
+  ],
+  "insomnia": [
+    "insomnia",
+    "neend na aana",
+    "neend ki samasya"
+  ],
+  "hallucination": [
+    "hallucination",
+    "bhram",
+    "galat dekhna"
+  ],
+  "irritability": [
+    "irritability",
+    "chidhchidhapan"
+  ],
+  "pain": [
+    "pain",
+    "ache",
+    "dard"
+  ],
+  "redness": [
+    "redness",
+    "lalima",
+    "laal",
+    "skin red"
+  ],
+  "nose bleeding": [
+    "naak se khoon",
+    "epistaxis",
+    "naak khoon aana"
+  ]
+}
